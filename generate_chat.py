@@ -1,3 +1,5 @@
+# This is MY WORK
+
 from PIL import Image, ImageFont, ImageDraw 
 from pilmoji import Pilmoji
 import sys
