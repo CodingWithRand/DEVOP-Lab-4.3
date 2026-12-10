@@ -1,0 +1,43 @@
+
+
+Kitty:
+Where are you I hope you are okay 😢 35 1.988 => 1s 59.280000f
+
+
+Kitty:
+Brotherrr 9 0.5004000000000001 => 0s 30.024000f
+
+
+Noodle:
+🫠 1 0.0528 => 0s 3.168000f
+
+
+Noodle:
+Heyyy 5 0.266 => 0s 15.960000f
+
+
+Noodle:
+
+
+
+
+Kitty:
+Where are you I hope you are okay 😢 35 2.002 => 2s 0.120000f
+
+
+Kitty:
+Brotherrr 9 0.5111999999999999 => 0s 30.672000f
+
+
+Noodle:
+🫠 1 0.0504 => 0s 3.024000f
+
+
+Noodle:
+Heyyy 5 0.272 => 0s 16.320000f
+
+
+Noodle:
+
+
+Are you doing good? 😖 21 1.1927999999999999 => 1s 11.568000f
